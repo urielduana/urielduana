@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c9e6a&height=220&section=header&text=Uriel%20Duana&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Mid-Senior%20Full%20Stack%20Developer&descAlignY=58&descSize=20" alt="Uriel Duana, Mid-Senior Full Stack Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0933,50:4c1d95,100:9333ea&height=220&section=header&text=Uriel%20Duana&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Mid-Senior%20Full%20Stack%20Developer&descAlignY=58&descSize=20" alt="Uriel Duana, Mid-Senior Full Stack Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=2C9E6A&center=true&vCenter=true&width=600&lines=Web+%26+mobile%2C+end+to+end;NestJS+%C2%B7+Nuxt+%C2%B7+React+Native+%C2%B7+Python;Linux+tinkerer+and+gecko+lover+%F0%9F%A6%8E" alt="Web and mobile, end to end" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&width=600&lines=Web+%26+mobile%2C+end+to+end;NestJS+%C2%B7+Nuxt+%C2%B7+React+Native+%C2%B7+Python;Linux+tinkerer+and+gecko+lover+%F0%9F%A6%8E" alt="Web and mobile, end to end" />
 
 </div>
 
@@ -49,8 +49,8 @@ Developer at **SoftOil Technology**, where I work under [@uriel-duana](https://g
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=urielduana&color=2c9e6a&style=flat&label=Profile+views" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=urielduana&color=9333ea&style=flat&label=Profile+views" alt="Profile views" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c9e6a&height=120&section=footer" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0933,50:4c1d95,100:9333ea&height=120&section=footer" alt="" />
 
 </div>
