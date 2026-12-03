@@ -1,24 +1,56 @@
-# 💫 About Me:
-🔭 I’m currently working on web development<br>💡 I’m looking new ideas<br>🤖 I’m currently learning new technologies to create new stuff<br>🦎 Gecko's lover
+<div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c9e6a&height=220&section=header&text=Uriel%20Duana&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Mid-Senior%20Full%20Stack%20Developer&descAlignY=58&descSize=20" alt="Uriel Duana, Mid-Senior Full Stack Developer" />
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/uriel.duanachavez) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/uduana25) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/urielduana) 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=2C9E6A&center=true&vCenter=true&width=600&lines=Web+%26+mobile%2C+end+to+end;NestJS+%C2%B7+Nuxt+%C2%B7+React+Native+%C2%B7+Python;Linux+tinkerer+and+gecko+lover+%F0%9F%A6%8E" alt="Web and mobile, end to end" />
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=java&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=flat&logo=dart&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat&logo=Flutter&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=flat&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=flat&logo=vuedotjs&logoColor=%234FC08D) ![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=flat&logo=vuetify&logoColor=AEDDFF) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=flat&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat&logo=Canva&logoColor=white) ![Inkscape](https://img.shields.io/badge/Inkscape-e0e0e0?style=flat&logo=inkscape&logoColor=080A13) ![Gimp Gnu Image Manipulation Program](https://img.shields.io/badge/Gimp-657D8B?style=flat&logo=gimp&logoColor=FFFFFF) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white) ![Prezi](https://img.shields.io/badge/Prezi-%23000000.svg?style=flat&logo=Prezi&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=flat&logo=Trello&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=urielduana&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=urielduana&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=urielduana&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+</div>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
+## 👋 Hi there
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=urielduana&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
+**Mid-Senior Full Stack Developer** · Mexico 🇲🇽 · aka `vadose`
 
----
-[![](https://visitcount.itsvg.in/api?id=urielduana&icon=0&color=11)](https://visitcount.itsvg.in)
+I build web and mobile products end to end: APIs, interfaces, apps and the pipelines that ship them. I like Linux, tinkering with my own homelab, and geckos.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/urielduana/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=flat&logo=githubpages&logoColor=white)](https://urielduana.github.io/portafolio/)
+[![Work profile](https://img.shields.io/badge/Work_GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/uriel-duana)
+
+## 💼 What I'm doing now
+
+Developer at **SoftOil Technology**, where I work under [@uriel-duana](https://github.com/uriel-duana) (mostly private repositories).
+
+- 📱 **Mobile:** apps with React Native and Expo, including kiosk-style Android screens
+- ⚙️ **Backend:** services with NestJS, TypeScript and Python
+- 🖥️ **Frontend:** web interfaces with Nuxt and Vue
+- 🚦 **Delivery:** CI workflows with GitHub Actions, Docker builds
+- 📚 **Engineering practice:** technical documentation and architecture decision records
+- 🤖 **Workflow:** AI-assisted development with coding agents
+
+## 🧰 Tech stack
+
+**Daily**
+
+![Daily stack](https://skillicons.dev/icons?i=ts,nestjs,prisma,postgres,vue,nuxtjs,react,tailwind,python,docker,githubactions,git)
+
+**Also worked with**
+
+![Other tools](https://skillicons.dev/icons?i=js,php,laravel,flutter,dart,java,mysql,aws,figma)
+
+## 🚀 Personal projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [PaidIt](https://github.com/urielduana/PaidIt) | Streamlining payment processes on GitHub | Vue |
+| [AppPlanner](https://github.com/urielduana/AppPlanner) | Task management with authentication and CRUD | TypeScript |
+| [SnapSnap](https://github.com/urielduana/SnapSnap) · [API](https://github.com/urielduana/SnapSnap_Api) | Photo-sharing social app | Flutter, PHP |
+| [SVG-Generator](https://github.com/urielduana/SVG-Generator) | Bulk PDF rendering for tags | Python |
+| [Portfolio](https://github.com/urielduana/portafolio) | My personal site | React, Vite |
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=urielduana&color=2c9e6a&style=flat&label=Profile+views" alt="Profile views" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c9e6a&height=120&section=footer" alt="" />
+
+</div>
